@@ -1,0 +1,18 @@
+# build outputs
+build/
+*.o
+
+# test artefacts
+tests/out/
+tests/fixtures/
+*.gds
+
+# keep the shipped binary and demo drawing
+dist/*
+!dist/dxf2gds.exe
+!dist/sample.dxf
+
+# python
+__pycache__/
+*.pyc
+tests/expected.json

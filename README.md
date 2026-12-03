@@ -87,3 +87,7 @@ src/convert.cpp   单位、图层映射、块引用、统计与预览几何
 src/ui.cpp        全自绘 Win32 界面（GDI、双缓冲、DPI 感知、拖放）
 src/main.cpp      入口，附带 --batch 无界面模式（测试用）
 ```
+
+## 许可证
+
+MIT License — 见 [LICENSE](LICENSE)。可自由用于商业项目，保留版权声明即可。

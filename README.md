@@ -3,6 +3,9 @@
 Windows 原生图形界面的 DXF 转 GDSII 工具。纯 Win32 自绘界面，单个 3 MB 的 exe，
 不依赖 Qt/MFC，也不需要安装运行库（除系统自带 UCRT）。
 
+**[下载 v1.0.0](https://github.com/revesis/dxf2gds/releases/tag/v1.0.0)** —
+`dxf2gds-1.0.0-win64.exe`，双击即用，或 `--batch in.dxf out.gds` 无界面转换。
+
 ![主界面](docs/screenshot-main.png)
 
 ## 功能
